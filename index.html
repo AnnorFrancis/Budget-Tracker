@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Budget Tracker</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Load React + ReactDOM from CDN -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <!-- Load Babel to transpile JSX in browser (for learning/demo only) -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <h1>Personal Budget Tracker (React)</h1>
+      <!-- React renders here -->
+      <div id="root"></div>
+    </main>
+
+    <!-- App logic, written in JSX, compiled by Babel in browser -->
+    <script type="text/babel" src="app.jsx"></script>
+  </body>
+</html>
